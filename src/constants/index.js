@@ -1,7 +1,6 @@
 import { cisco } from "../assets/images";
 
 const pdfFiles = import.meta.glob('../assets/**/*.pdf', { eager: true, query: '?url', import: 'default' });
-console.log('PDFs found:', Object.keys(pdfFiles));
 
 const pdf = (name) => {
   const wanted = name.replace(/_Certificate\.pdf$/i, '').toLowerCase();
@@ -9,6 +8,7 @@ const pdf = (name) => {
   return key ? pdfFiles[key] : undefined;
 
 };
+
 import {
     car,
     contact,

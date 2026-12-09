@@ -1,14 +1,12 @@
 import { cisco } from "../assets/images";
 
 const pdfFiles = import.meta.glob('../assets/**/*.pdf', { eager: true, query: '?url', import: 'default' });
-
 const pdf = (name) => {
   const wanted = name.replace(/_Certificate\.pdf$/i, '').toLowerCase();
   const key = Object.keys(pdfFiles).find((k) => k.toLowerCase().includes(wanted));
-  return key ? pdfFiles[key] : undefined;
+return key ? pdfFiles[key] : undefined;
 
 };
-
 import {
     car,
     contact,
@@ -124,7 +122,7 @@ export const certifications = [
         title: "Computer Hardware Basics",
         company_name: "Cisco Networking Academy",
         icon: cisco,
-        date: "May 2024",
+        date: "May 9, 2024",
         points: [
             "Learned to identify, install and troubleshoot core computer components.",
             "Understood how hardware, firmware and peripherals work together.",
@@ -135,7 +133,7 @@ export const certifications = [
         title: "Cyber Threat Management",
         company_name: "Cisco Networking Academy",
         icon: cisco,
-        date: "May 2024",
+        date: "May 10, 2024",
         points: [
             "Learned how to identify, assess and respond to cyber threats.",
             "Covered risk management and security monitoring concepts.",
@@ -146,7 +144,7 @@ export const certifications = [
         title: "Data Analytics Essentials",
         company_name: "Cisco Networking Academy",
         icon: cisco,
-        date: "May 2024",
+        date: "May 9, 2024",
         points: [
             "Learned the basics of collecting, cleaning and analyzing data.",
             "Explored how data supports better decisions.",
@@ -157,7 +155,7 @@ export const certifications = [
         title: "Endpoint Security",
         company_name: "Cisco Networking Academy",
         icon: cisco,
-        date: "May 2024",
+        date: "May 10, 2024",
         points: [
             "Learned how to protect devices from malware and attacks.",
             "Covered endpoint hardening and monitoring fundamentals.",
@@ -168,7 +166,7 @@ export const certifications = [
         title: "Ethical Hacker",
         company_name: "Cisco Networking Academy",
         icon: cisco,
-        date: "May 2024",
+        date: "May 11, 2024",
         points: [
             "Learned penetration testing methodology and common attack techniques.",
             "Studied how to find vulnerabilities in order to secure systems.",
@@ -179,7 +177,7 @@ export const certifications = [
         title: "Introduction to Cybersecurity",
         company_name: "Cisco Networking Academy",
         icon: cisco,
-        date: "May 2024",
+        date: "May 10, 2024",
         points: [
             "Covered core security concepts, threats and best practices.",
             "Learned how to protect personal and organizational data.",
@@ -190,7 +188,7 @@ export const certifications = [
         title: "Introduction to IoT",
         company_name: "Cisco Networking Academy",
         icon: cisco,
-        date: "May 2024",
+        date: "May 11, 2024",
         points: [
             "Explored how connected devices, sensors and networks interact.",
             "Studied IoT use cases and security considerations.",
@@ -201,7 +199,7 @@ export const certifications = [
         title: "Network Addressing and Basic Troubleshooting",
         company_name: "Cisco Networking Academy",
         icon: cisco,
-        date: "May 2024",
+        date: "May 10, 2024",
         points: [
             "Learned IP addressing and subnetting basics.",
             "Learned step-by-step methods to diagnose network problems.",
@@ -212,7 +210,7 @@ export const certifications = [
         title: "Network Defense",
         company_name: "Cisco Networking Academy",
         icon: cisco,
-        date: "May 2024",
+        date: "May 10, 2024",
         points: [
             "Studied firewalls, access control and defensive network design.",
             "Learned how to detect and reduce network attacks.",
@@ -223,7 +221,7 @@ export const certifications = [
         title: "Network Support and Security",
         company_name: "Cisco Networking Academy",
         icon: cisco,
-        date: "May 2024",
+        date: "May 9, 2024",
         points: [
             "Covered network support tasks and common security measures.",
             "Learned how to keep networks secure and reliable.",
@@ -234,7 +232,7 @@ export const certifications = [
         title: "Networking Basics",
         company_name: "Cisco Networking Academy",
         icon: cisco,
-        date: "May 2024",
+        date: "May 10, 2024",
         points: [
             "Learned how networks, protocols and the internet work.",
             "Covered network components, models and common services.",
@@ -245,7 +243,7 @@ export const certifications = [
         title: "Networking Devices and Initial Configuration",
         company_name: "Cisco Networking Academy",
         icon: cisco,
-        date: "May 2024",
+        date: "May 9, 2024",
         points: [
             "Learned basic configuration of switches and routers.",
             "Learned how network devices connect and communicate.",
@@ -256,7 +254,7 @@ export const certifications = [
         title: "Operating Systems Basics",
         company_name: "Cisco Networking Academy",
         icon: cisco,
-        date: "May 2024",
+        date: "May 11, 2024",
         points: [
             "Studied how operating systems manage files, processes and hardware.",
             "Learned command line and basic system administration.",

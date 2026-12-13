@@ -16,7 +16,7 @@ const Contact = () => {
       audioRef.current = audio;
       audio.loop = true;
       audio.volume = 0.2;
-      audio.play();
+      audio.play().catch(() => setIsPlayingMusic(false));
   
       return () => {
         audio.pause();

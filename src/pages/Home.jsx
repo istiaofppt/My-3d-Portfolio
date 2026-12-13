@@ -31,7 +31,7 @@ const Home = () => {
     if (!audio) return;
 
     if (isPlayingMusic) {
-      audio.play();
+      audio.play().catch(() => setIsPlayingMusic(false));
     } else {
       audio.pause();
     }
